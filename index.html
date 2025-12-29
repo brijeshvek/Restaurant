@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-warning" href="#">
+          <i class="bi bi-egg-fried me-2"></i>GOLDEN PLATE
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#featured">Featured</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="menuDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Menu
+              </a>
+              <ul class="dropdown-menu shadow" aria-labelledby="menuDropdown">
+                <li><a class="dropdown-item" href="#menu">Appetizers</a></li>
+                <li><a class="dropdown-item" href="#menu">Main Course</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#menu">Desserts</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item ms-lg-3">
+              <a
+                class="btn btn-outline-warning rounded-pill px-4"
+                href="#reservation"
+                >Book Table</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!--hero section-->
+    <section id="home">
+      <div
+        class="hero-wrap d-flex align-items-center justify-content-center text-center text-white"
+      >
+        <div class="overlay"></div>
+        <div class="container z-index-1">
+          <h1 class="display-2 fw-bold mb-3 animate-fade-in">
+            Exquisite Dining <br />
+            <span class="text-warning">Redefined</span>
+          </h1>
+          <p class="lead mb-4 fs-4">
+            Experience the perfect blend of traditional flavors and modern
+            culinary art.
+          </p>
+          <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+            <a href="#menu" class="btn btn-warning btn-lg px-4 me-sm-3"
+              >View Menu</a
+            >
+            <a href="#reservation" class="btn btn-outline-light btn-lg px-4"
+              >Book a Table</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--about section -->
+    <section id="about" class="py-5 bg-white overflow-hidden">
+      <div class="container py-lg-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 position-relative">
+            <div class="about-img-stack">
+              <img
+                src="./Professional Kitchen.jpg"
+                class="img-fluid rounded-3 shadow-lg main-img"
+                alt="Our Kitchen"
+              />
+              <div
+                class="experience-badge bg-warning p-4 rounded-3 shadow text-center d-none d-md-block"
+              >
+                <h2 class="fw-bold mb-0">30+</h2>
+                <span class="text-uppercase small fw-bold"
+                  >Years of Passion</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <h6 class="text-warning text-uppercase fw-bold ls-2 mb-3">
+              Our Story
+            </h6>
+            <h2 class="display-5 fw-bold mb-4">
+              Crafting Culinary Memories Since 1995
+            </h2>
+            <p class="text-muted mb-4 lead">
+              The Golden Plate started as a small family-owned bistro with a
+              simple vision: to bring people together through the power of
+              honest, seasonal ingredients and exceptional hospitality.
+            </p>
+            <p class="text-muted mb-5">
+              Every dish that leaves our kitchen is a labor of love. We partner
+              with local farmers and sustainable fisheries to ensure that we
+              only serve the freshest, most ethical ingredients available. Our
+              award-winning chefs combine traditional techniques with modern
+              creativity to deliver an unforgettable dining experience.
+            </p>
+
+            <div class="row g-4 mb-5">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <div class="icon-box bg-light p-3 rounded-circle me-3">
+                    <i class="bi bi-award text-warning fs-3"></i>
+                  </div>
+                  <div>
+                    <h6 class="fw-bold mb-0">Award Winning</h6>
+                    <small class="text-muted">Best Fine Dining 2024</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <div class="icon-box bg-light p-3 rounded-circle me-3">
+                    <i class="bi bi-heart text-warning fs-3"></i>
+                  </div>
+                  <div>
+                    <h6 class="fw-bold mb-0">Fresh Ingredients</h6>
+                    <small class="text-muted">100% Organic Sourcing</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="#team" class="btn btn-dark btn-lg px-4 rounded-pill"
+              >Meet Our Chefs</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--featured section-->
+    <section id="featured" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h6 class="text-warning text-uppercase fw-bold">Our Specializations</h6>
+            <h2 class="display-5 fw-bold">Gujarati, Punjabi & Chinese</h2>
+            <hr class="mx-auto border-warning border-3 opacity-100" style="width: 60px;">
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="Dish1.avif" class="card-img-top" alt="Thali">
+                        <div class="category-badge bg-success">Gujarati</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Executive Gujarati Thali</h5>
+                        <p class="small text-muted">Complete meal with Dhokla, Shaak, Dal, and Rotli.</p>
+                        <p class="text-warning fw-bold mb-0">$18.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="Dish2.jpg" class="card-img-top" alt="Khandvi">
+                        <div class="category-badge bg-success">Gujarati</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Surti Locho & Khandvi</h5>
+                        <p class="small text-muted">Steamed chickpea flour snacks tempered with mustard.</p>
+                        <p class="text-warning fw-bold mb-0">$10.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="Dish3.jpg" class="card-img-top" alt="Undhiyu">
+                        <div class="category-badge bg-success">Gujarati</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Seasonal Undhiyu</h5>
+                        <p class="small text-muted">Mixed vegetable casserole with fenugreek dumplings.</p>
+                        <p class="text-warning fw-bold mb-0">$15.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="Dish4.avif" class="card-img-top" alt="Dhokla">
+                        <div class="category-badge bg-success">Gujarati</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Nylon Khaman</h5>
+                        <p class="small text-muted">Spongy, juicy steamed cakes with green chutney.</p>
+                        <p class="text-warning fw-bold mb-0">$8.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="Dish5.avif" class="card-img-top" alt="Paneer">
+                        <div class="category-badge bg-danger">Punjabi</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Paneer Butter Masala</h5>
+                        <p class="small text-muted">Cottage cheese in a rich tomato and cream gravy.</p>
+                        <p class="text-warning fw-bold mb-0">$16.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="Dish6.avif" class="card-img-top" alt="Chole">
+                        <div class="category-badge bg-danger">Punjabi</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Amritsari Chole Bhature</h5>
+                        <p class="small text-muted">Spicy chickpeas served with fluffy fried bread.</p>
+                        <p class="text-warning fw-bold mb-0">$14.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="Dish7.avif" class="card-img-top" alt="Dal Makhani">
+                        <div class="category-badge bg-danger">Punjabi</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Slow Cooked Dal Makhani</h5>
+                        <p class="small text-muted">Black lentils simmered overnight with butter.</p>
+                        <p class="text-warning fw-bold mb-0">$15.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="./Dish8.jpg" class="card-img-top" alt="Kulcha">
+                        <div class="category-badge bg-danger">Punjabi</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Stuffed Aloo Kulcha</h5>
+                        <p class="small text-muted">Tandoor baked bread stuffed with spiced potatoes.</p>
+                        <p class="text-warning fw-bold mb-0">$9.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="./Dish9.jpg" class="card-img-top" alt="Noodles">
+                        <div class="category-badge bg-info text-dark">Chinese</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Schezwan Hakka Noodles</h5>
+                        <p class="small text-muted">Stir-fried noodles with fiery schezwan sauce.</p>
+                        <p class="text-warning fw-bold mb-0">$12.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="Dish10.avif" class="card-img-top" alt="Manchurian">
+                        <div class="category-badge bg-info text-dark">Chinese</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Veg Manchurian Gravy</h5>
+                        <p class="small text-muted">Vegetable dumplings in a soy-garlic sauce.</p>
+                        <p class="text-warning fw-bold mb-0">$13.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="./Dish11.avif" class="card-img-top" alt="Paneer Chilli">
+                        <div class="category-badge bg-info text-dark">Chinese</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Paneer Chilli Dry</h5>
+                        <p class="small text-muted">Wok-tossed paneer with bell peppers and onions.</p>
+                        <p class="text-warning fw-bold mb-0">$14.50</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 border-0 shadow-sm dish-card">
+                    <div class="img-container">
+                        <img src="./Dish12.avif" class="card-img-top" alt="Fried Rice">
+                        <div class="category-badge bg-info text-dark">Chinese</div>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Burnt Garlic Fried Rice</h5>
+                        <p class="small text-muted">Basmati rice tossed with aromatic burnt garlic.</p>
+                        <p class="text-warning fw-bold mb-0">$12.50</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!--menu section-->
+    <section id="menu" class="py-5 bg-white">
+    <div class="container py-lg-5">
+        <div class="text-center mb-5">
+            <h6 class="text-warning text-uppercase fw-bold">Discover Our Flavors</h6>
+            <h2 class="display-5 fw-bold">The Categorized Menu</h2>
+            <hr class="mx-auto border-warning border-3 opacity-100" style="width: 60px;">
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="accordion accordion-flush shadow-sm" id="restaurantMenu">
+                    
+                    <div class="accordion-item mb-3 border rounded">
+                        <h2 class="accordion-header" id="headingGujarati">
+                            <button class="accordion-button fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#gujaratiMenu" aria-expanded="true">
+                                <i class="bi bi-flower1 me-3 text-warning"></i> Authentic Gujarati
+                            </button>
+                        </h2>
+                        <div id="gujaratiMenu" class="accordion-collapse collapse show" data-bs-parent="#restaurantMenu">
+                            <div class="accordion-body">
+                                <div class="menu-item d-flex justify-content-between align-items-center mb-4">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Special Surti Undhiyu</h6>
+                                        <p class="small text-muted mb-0">Seasonal mixed vegetables with fenugreek muthiya.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$14.00</span>
+                                </div>
+                                <div class="menu-item d-flex justify-content-between align-items-center mb-4">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Khaman Dhokla Plate</h6>
+                                        <p class="small text-muted mb-0">Soft, fluffy steamed chickpea cakes with mustard tempering.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$8.00</span>
+                                </div>
+                                <div class="menu-item d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Gujarati Kadhi-Khichdi</h6>
+                                        <p class="small text-muted mb-0">Sweet & sour yogurt curry served with seasoned rice.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$12.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item mb-3 border rounded">
+                        <h2 class="accordion-header" id="headingPunjabi">
+                            <button class="accordion-button collapsed fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#punjabiMenu">
+                                <i class="bi bi-fire me-3 text-warning"></i> North Indian Punjabi
+                            </button>
+                        </h2>
+                        <div id="punjabiMenu" class="accordion-collapse collapse" data-bs-parent="#restaurantMenu">
+                            <div class="accordion-body">
+                                <div class="menu-item d-flex justify-content-between align-items-center mb-4">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Paneer Tikka Masala</h6>
+                                        <p class="small text-muted mb-0">Tandoori cottage cheese in a rich, spicy gravy.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$16.00</span>
+                                </div>
+                                <div class="menu-item d-flex justify-content-between align-items-center mb-4">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Dal Makhani (Signature)</h6>
+                                        <p class="small text-muted mb-0">Lentils simmered for 12 hours with butter and cream.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$15.00</span>
+                                </div>
+                                <div class="menu-item d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Amritsari Kulcha with Chole</h6>
+                                        <p class="small text-muted mb-0">Crispy stuffed bread served with spicy chickpeas.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$13.50</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item mb-3 border rounded">
+                        <h2 class="accordion-header" id="headingChinese">
+                            <button class="accordion-button collapsed fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#chineseMenu">
+                                <i class="bi bi-translate me-3 text-warning"></i> Indo-Chinese Fusion
+                            </button>
+                        </h2>
+                        <div id="chineseMenu" class="accordion-collapse collapse" data-bs-parent="#restaurantMenu">
+                            <div class="accordion-body">
+                                <div class="menu-item d-flex justify-content-between align-items-center mb-4">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Triple Schezwan Rice</h6>
+                                        <p class="small text-muted mb-0">Combination of fried rice, noodles, and spicy gravy.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$14.00</span>
+                                </div>
+                                <div class="menu-item d-flex justify-content-between align-items-center mb-4">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Dry Veg Manchurian</h6>
+                                        <p class="small text-muted mb-0">Crispy vegetable balls tossed in soy-ginger sauce.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$11.00</span>
+                                </div>
+                                <div class="menu-item d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Chilli Paneer (Wok-Tossed)</h6>
+                                        <p class="small text-muted mb-0">Cottage cheese with peppers in a spicy oriental sauce.</p>
+                                    </div>
+                                    <span class="fw-bold text-warning">$13.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!--reservation section-->
+    <section id="reservation" class="py-5 bg-dark text-white">
+      <div class="container py-lg-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <h6 class="text-warning text-uppercase fw-bold mb-3">
+              Book a Table
+            </h6>
+            <h2 class="display-5 fw-bold mb-4">Make a Reservation</h2>
+            <p class="text-secondary mb-4">
+              Join us for an unforgettable culinary journey. Whether it's a
+              romantic dinner, a family gathering, or a business lunch, we
+              ensure the perfect setting.
+            </p>
+            <div class="d-flex align-items-center mb-3">
+              <i class="bi bi-telephone text-warning fs-4 me-3"></i>
+              <span>+1 (234) 567-8910</span>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <i class="bi bi-envelope text-warning fs-4 me-3"></i>
+              <span>reservations@goldenplate.com</span>
+            </div>
+            <div class="d-flex align-items-center">
+              <i class="bi bi-clock text-warning fs-4 me-3"></i>
+              <span>Open Daily: 11:00 AM - 11:00 PM</span>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div
+              class="card border-0 bg-secondary bg-opacity-10 p-4 p-md-5 rounded-4 shadow-lg"
+            >
+              <form
+                id="reservationForm"
+                class="row g-3 needs-validation"
+                novalidate
+              >
+                <div class="col-md-6">
+                  <label class="form-label small text-uppercase fw-bold text-light"
+                    >Full Name</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control form-control-lg bg-transparent text-white border-secondary"
+                    placeholder="John Doe"
+                    required
+                  />
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label small text-uppercase fw-bold text-light"
+                    >Phone Number</label
+                  >
+                  <input
+                    type="tel"
+                    class="form-control form-control-lg bg-transparent text-white border-secondary"
+                    placeholder="+1..."
+                    required
+                  />
+                  <div class="invalid-feedback">
+                    A valid phone number is required.
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label small text-uppercase fw-bold text-light"
+                    >Date</label
+                  >
+                  <input
+                    type="date"
+                    id="resDate"
+                    class="form-control form-control-lg bg-transparent text-white border-secondary"
+                    required
+                  />
+                  <div class="invalid-feedback">Please select a date.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label small text-uppercase fw-bold text-light"
+                    >Guests</label
+                  >
+                  <select
+                    class="form-select form-select-lg bg-transparent text-white border-secondary"
+                    required
+                  >
+                    <option selected disabled value="">
+                      Number of people...
+                    </option>
+                    <option class="text-dark">1 Person</option>
+                    <option class="text-dark">2 People</option>
+                    <option class="text-dark">3-4 People</option>
+                    <option class="text-dark">5+ People</option>
+                  </select>
+                  <div class="invalid-feedback">Please select guest count.</div>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label small text-uppercase fw-bold text-light"
+                    >Special Requests</label
+                  >
+                  <textarea
+                    class="form-control bg-transparent text-white border-secondary"
+                    rows="3"
+                    placeholder="Allergies, anniversaries, etc."
+                  ></textarea>
+                </div>
+
+                <div class="col-12 mt-4">
+                  <button
+                    class="btn btn-warning btn-lg w-100 fw-bold py-3 text-uppercase"
+                    type="submit"
+                  >
+                    Confirm Reservation
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--gallery section-->
+    <section id="gallery" class="py-5 bg-light">
+      <div class="container-fluid px-4">
+        <div class="text-center mb-5">
+          <h6 class="text-warning text-uppercase fw-bold">Visual Journey</h6>
+          <h2 class="display-5 fw-bold">Our Culinary Gallery</h2>
+          <hr
+            class="mx-auto border-warning border-3 opacity-100"
+            style="width: 60px"
+          />
+          <p class="text-muted">
+            Scroll horizontally to explore our kitchen and atmosphere (25+
+            Images)
+          </p>
+        </div>
+
+        <div class="horizontal-scroll-wrapper">
+          <div class="gallery-card">
+            <img
+              src="GallyerImg (1).jpg"
+              alt="Gallery 1"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="GallyerImg (2).jpg"
+              alt="Gallery 2"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="GallyerImg (3).jpg"
+              alt="Gallery 3"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="GallyerImg (4).jpg"
+              alt="Gallery 4"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="GallyerImg (5).jpg"
+              alt="Gallery 5"
+            />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (6).jpg" alt="G6" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (7).jpg" alt="G7" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (8).jpg" alt="G8" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (9).jpg" alt="G9" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (10).jpg" alt="G10" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (11).jpg" alt="G11" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (12).jpg" alt="G12" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (13).jpg" alt="G13" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (14).jpg" alt="G14" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (15).jpg" alt="G15" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (16).jpg" alt="G16" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (17).jpg" alt="G17" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (18).jpg" alt="G18" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (19).jpg" alt="G19" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (20).jpg" alt="G20" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (21).jpg" alt="G21" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (22).jpg" alt="G22" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (23).jpg" alt="G23" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (24).jpg" alt="G24" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (25).jpg" alt="G25" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (26).jpg" alt="G26" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (27).jpg" alt="G27" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (28).jpg" alt="G28" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (29).jpg" alt="G29" />
+          </div>
+          <div class="gallery-card">
+            <img src="GallyerImg (30).jpg" alt="G30" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--team section-->
+    <section id="team" class="py-5 bg-white">
+      <div class="container py-lg-5">
+        <div class="text-center mb-5">
+          <h6 class="text-warning text-uppercase fw-bold">Masterminds</h6>
+          <h2 class="display-5 fw-bold">Meet Our Expert Chefs</h2>
+          <hr
+            class="mx-auto border-warning border-3 opacity-100"
+            style="width: 60px"
+          />
+        </div>
+
+        <div class="row g-4 justify-content-center align-items-center">
+          <div class="col-lg-4 col-md-6">
+            <div class="chef-card text-center">
+              <div class="chef-img-box mb-4">
+                <img
+                  src="./Chef Marco Rossi.jpg"
+                  alt="Executive Chef"
+                  class="img-fluid rounded-circle shadow"
+                />
+                <div class="chef-social">
+                  <a href="#"><i class="bi bi-facebook"></i></a>
+                  <a href="#"><i class="bi bi-instagram"></i></a>
+                  <a href="#"><i class="bi bi-twitter"></i></a>
+                </div>
+              </div>
+              <h4 class="fw-bold">Chef Marco Rossi</h4>
+              <p class="text-warning fw-bold text-uppercase small">
+                Executive Chef
+              </p>
+              <p class="text-muted px-3">
+                With 20 years of experience in Michelin-star kitchens, Marco
+                brings the heart of Italy to your plate.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="chef-card text-center">
+              <div class="chef-img-box mb-4">
+                <img
+                  src="Chef Elena Dubois.jpg"
+                  alt="Pastry Chef"
+                  class="img-fluid rounded-circle shadow"
+                />
+                <div class="chef-social">
+                  <a href="#"><i class="bi bi-facebook"></i></a>
+                  <a href="#"><i class="bi bi-instagram"></i></a>
+                  <a href="#"><i class="bi bi-twitter"></i></a>
+                </div>
+              </div>
+              <h4 class="fw-bold">Chef Elena Dubois</h4>
+              <p class="text-warning fw-bold text-uppercase small">
+                Pastry Specialist
+              </p>
+              <p class="text-muted px-3">
+                Master of desserts, Elena blends French techniques with local
+                flavors to create edible art.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="chef-card text-center">
+              <div class="chef-img-box mb-4">
+                <img
+                  src="./Chef John Smith.jpg"
+                  alt="Sous Chef"
+                  class="img-fluid rounded-circle shadow"
+                />
+                <div class="chef-social">
+                  <a href="#"><i class="bi bi-facebook"></i></a>
+                  <a href="#"><i class="bi bi-instagram"></i></a>
+                  <a href="#"><i class="bi bi-twitter"></i></a>
+                </div>
+              </div>
+              <h4 class="fw-bold">Chef John Smith</h4>
+              <p class="text-warning fw-bold text-uppercase small">Sous Chef</p>
+              <p class="text-muted px-3">
+                The engine of our kitchen, John ensures every dish meets our
+                strict standards of excellence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--testimonials section-->
+    <section id="testimonials" class="py-5 bg-light">
+      <div class="container py-lg-5">
+        <div class="text-center mb-5">
+          <h6 class="text-warning text-uppercase fw-bold">Testimonials</h6>
+          <h2 class="display-5 fw-bold">What Our Guests Say</h2>
+          <hr
+            class="mx-auto border-warning border-3 opacity-100"
+            style="width: 60px"
+          />
+        </div>
+
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                  <div
+                    class="testimonial-content p-4 p-md-5 bg-white shadow-sm rounded-4 position-relative"
+                  >
+                    <i
+                      class="bi bi-quote text-warning display-1 position-absolute top-0 start-0 opacity-25 ms-3"
+                    ></i>
+                    <p class="lead italic mb-4">
+                      "The atmosphere was electric and the food was beyond
+                      words. The truffle pasta is easily the best I've had
+                      outside of Italy. Truly a 5-star experience!"
+                    </p>
+                    <div
+                      class="d-flex align-items-center justify-content-center"
+                    >
+                      <img
+                        src="https://i.pravatar.cc/60?u=1"
+                        class="rounded-circle me-3"
+                        alt="User"
+                      />
+                      <div class="text-start">
+                        <h6 class="fw-bold mb-0">Sarah Jenkins</h6>
+                        <small class="text-muted">Food Critic</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                  <div
+                    class="testimonial-content p-4 p-md-5 bg-white shadow-sm rounded-4 position-relative"
+                  >
+                    <i
+                      class="bi bi-quote text-warning display-1 position-absolute top-0 start-0 opacity-25 ms-3"
+                    ></i>
+                    <p class="lead italic mb-4">
+                      "A perfect spot for our anniversary. The staff went above
+                      and beyond to make us feel special. Highly recommend the
+                      lamb rack and the lava cake!"
+                    </p>
+                    <div
+                      class="d-flex align-items-center justify-content-center"
+                    >
+                      <img
+                        src="https://i.pravatar.cc/60?u=2"
+                        class="rounded-circle me-3"
+                        alt="User"
+                      />
+                      <div class="text-start">
+                        <h6 class="fw-bold mb-0">Michael Chen</h6>
+                        <small class="text-muted">Verified Guest</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                  <div
+                    class="testimonial-content p-4 p-md-5 bg-white shadow-sm rounded-4 position-relative"
+                  >
+                    <i
+                      class="bi bi-quote text-warning display-1 position-absolute top-0 start-0 opacity-25 ms-3"
+                    ></i>
+                    <p class="lead italic mb-4">
+                      "Incredible flavors and stunning presentation. You can
+                      tell they use fresh, local ingredients. This has become
+                      our go-to Friday night spot."
+                    </p>
+                    <div
+                      class="d-flex align-items-center justify-content-center"
+                    >
+                      <img
+                        src="https://i.pravatar.cc/60?u=3"
+                        class="rounded-circle me-3"
+                        alt="User"
+                      />
+                      <div class="text-start">
+                        <h6 class="fw-bold mb-0">Jessica Williams</h6>
+                        <small class="text-muted">Local Guide</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+          >
+            <span
+              class="carousel-control-prev-icon bg-dark rounded-circle"
+              aria-hidden="true"
+            ></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+          >
+            <span
+              class="carousel-control-next-icon bg-dark rounded-circle"
+              aria-hidden="true"
+            ></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!--services section-->
+    <section id="services" class="py-5 bg-white">
+    <div class="container py-lg-5">
+        <div class="text-center mb-5">
+            <h6 class="text-warning text-uppercase fw-bold ls-2">Beyond the Plate</h6>
+            <h2 class="display-5 fw-bold">Our Premium Services</h2>
+            <hr class="mx-auto border-warning border-3 opacity-100" style="width: 60px;">
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="service-box p-4 text-center shadow-sm h-100 border rounded-4 transition">
+                    <div class="service-icon mb-4">
+                        <i class="bi bi-cup-hot display-4 text-warning"></i>
+                    </div>
+                    <h5 class="fw-bold">Fine Dining</h5>
+                    <p class="text-muted small">Experience an exquisite atmosphere with world-class table service and a curated wine list.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-box p-4 text-center shadow-sm h-100 border rounded-4 transition">
+                    <div class="service-icon mb-4">
+                        <i class="bi bi-calendar-event display-4 text-warning"></i>
+                    </div>
+                    <h5 class="fw-bold">Private Events</h5>
+                    <p class="text-muted small">From birthdays to corporate dinners, our private VIP rooms offer the perfect intimate setting.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-box p-4 text-center shadow-sm h-100 border rounded-4 transition">
+                    <div class="service-icon mb-4">
+                        <i class="bi bi-truck display-4 text-warning"></i>
+                    </div>
+                    <h5 class="fw-bold">Outdoor Catering</h5>
+                    <p class="text-muted small">Bring the Golden Plate experience to your home or office with our professional catering team.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-box p-4 text-center shadow-sm h-100 border rounded-4 transition">
+                    <div class="service-icon mb-4">
+                        <i class="bi bi-bag-check display-4 text-warning"></i>
+                    </div>
+                    <h5 class="fw-bold">Home Delivery</h5>
+                    <p class="text-muted small">Enjoy your favorite gourmet dishes from the comfort of your couch with our eco-friendly delivery.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <p class="text-muted">Need a custom service? <a href="#contact" class="text-warning fw-bold text-decoration-none">Contact our concierge team</a></p>
+        </div>
+    </div>
+</section>
+    <!--offers section-->
+    <section id="offers" class="py-5 bg-light">
+    <div class="container py-lg-5">
+        <div class="text-center mb-5">
+            <h6 class="text-warning text-uppercase fw-bold ls-2">Limited Time</h6>
+            <h2 class="display-5 fw-bold">Exclusive Seasonal Offers</h2>
+            <hr class="mx-auto border-warning border-3 opacity-100" style="width: 60px;">
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm offer-card overflow-hidden">
+                    <div class="position-relative">
+                        <img src="OfferImg1.avif" class="card-img-top" alt="Happy Hour">
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-3">50% OFF</span>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Happy Hour</h5>
+                        <p class="text-muted small">Half price on all cocktails and appetizers every weekday from 4 PM to 6 PM.</p>
+                        <a href="#reservation" class="btn btn-sm btn-warning rounded-pill px-3">Claim Offer</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm offer-card overflow-hidden">
+                    <div class="position-relative">
+                        <img src="OfferImg2.jpg" class="card-img-top" alt="Family Sunday">
+                        <span class="badge bg-dark position-absolute top-0 end-0 m-3">Family Deal</span>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Family Sundays</h5>
+                        <p class="text-muted small">Kids under 10 eat for free with any adult main course purchase every Sunday.</p>
+                        <a href="#reservation" class="btn btn-sm btn-warning rounded-pill px-3">Book Table</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm offer-card overflow-hidden">
+                    <div class="position-relative">
+                        <img src="OfferImg3.avif" class="card-img-top" alt="Date Night">
+                        <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-3">Romantic</span>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Date Night Special</h5>
+                        <p class="text-muted small">A 3-course meal for two plus a bottle of house wine for just $85 total.</p>
+                        <a href="#reservation" class="btn btn-sm btn-warning rounded-pill px-3">View Set Menu</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm offer-card overflow-hidden">
+                    <div class="position-relative">
+                        <img src="OfferImg4.avif" class="card-img-top" alt="Business Lunch">
+                        <span class="badge bg-primary position-absolute top-0 end-0 m-3">Corporate</span>
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Business Lunch</h5>
+                        <p class="text-muted small">Express 2-course lunch served in under 45 minutes for busy professionals.</p>
+                        <a href="#reservation" class="btn btn-sm btn-warning rounded-pill px-3">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!--contact section-->
+<section id="contact" class="py-5 bg-white">
+    <div class="container py-lg-5">
+        <div class="row g-4">
+            <div class="col-lg-12 mb-4 text-center">
+                <h6 class="text-warning text-uppercase fw-bold ls-2">Find Us</h6>
+                <h2 class="display-5 fw-bold">Contact & Location</h2>
+                <hr class="mx-auto border-warning border-3 opacity-100" style="width: 60px;">
+            </div>
+            
+            <div class="col-lg-7">
+                <div class="ratio ratio-16x9 shadow rounded-4 overflow-hidden">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.471334759734!2d-73.985428!3d40.748441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1633000000000!5m2!1sen!2sus" 
+                        style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="p-4 p-md-5 bg-light rounded-4 h-100 d-flex flex-column justify-content-center">
+                    <div class="d-flex mb-4">
+                        <i class="bi bi-geo-alt-fill text-warning fs-3 me-3"></i>
+                        <div>
+                            <h5 class="fw-bold">Our Address</h5>
+                            <p class="text-muted mb-0">350 5th Ave, New York, NY 10118, United States</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4">
+                        <i class="bi bi-telephone-fill text-warning fs-3 me-3"></i>
+                        <div>
+                            <h5 class="fw-bold">Reservation Line</h5>
+                            <p class="text-muted mb-0">+1 (212) 555-0123</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4">
+                        <i class="bi bi-envelope-fill text-warning fs-3 me-3"></i>
+                        <div>
+                            <h5 class="fw-bold">General Inquiries</h5>
+                            <p class="text-muted mb-0">hello@goldenplate.com</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <i class="bi bi-clock-fill text-warning fs-3 me-3"></i>
+                        <div>
+                            <h5 class="fw-bold">Working Hours</h5>
+                            <p class="text-muted mb-0">Mon - Sun: 10:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!--footer-->
+<footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <h4 class="fw-bold text-warning mb-4">GOLDEN PLATE</h4>
+                <p class="text-secondary small">Redefining the art of dining with passion, precision, and locally sourced ingredients since 1995. Experience excellence in every bite.</p>
+                <div class="footer-social mt-4">
+                    <a href="#" class="btn btn-outline-warning btn-sm rounded-circle me-2"><img src="Instagram.svg" alt="" width="30"></a>
+                    <a href="#" class="btn btn-outline-warning btn-sm rounded-circle me-2"><img src="Facebook.svg" alt="" width="30"></a>
+                    <a href="#" class="btn btn-outline-warning btn-sm rounded-circle me-2"><img src="Twitter.svg" alt="" width="30"></a>
+                    <a href="#" class="btn btn-outline-warning btn-sm rounded-circle"><img src="YouTube.svg" alt="" width="30"></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h5 class="fw-bold mb-4">Quick Links</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#reservation">Book Table</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-4">Services</h5>
+                <ul class="list-unstyled footer-links text-secondary small">
+                    <li class="mb-2">Fine Dining & VIP Rooms</li>
+                    <li class="mb-2">Corporate Event Catering</li>
+                    <li class="mb-2">Wedding & Private Parties</li>
+                    <li class="mb-2">Home Gourmet Delivery</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-4">Newsletter</h5>
+                <p class="text-secondary small">Subscribe to get the latest offers and menu updates.</p>
+                <form class="mt-3">
+                    <div class="input-group">
+                        <input type="email" class="form-control bg-transparent border-secondary text-white" placeholder="Email Address">
+                        <button class="btn btn-warning" type="button">Join</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <hr class="my-5 border-secondary">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 text-secondary small">&copy; 2025 Golden Plate Restaurant. All Rights Reserved.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <p class="mb-0 text-secondary small">Designed with <i class="bi bi-heart-fill text-danger"></i> by YourBrand</p>
+            </div>
+        </div>
+    </div>
+</footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
